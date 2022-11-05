@@ -1,5 +1,6 @@
 # Welcome to the Social-Buzz-Data-Analysis-And-Insights wiki!
 1.**Data Dictionary of our data**
+
      ![image](https://user-images.githubusercontent.com/31557847/200135594-0ba09a20-3917-4b30-8938-66cfb48813d6.png)
      ![image](https://user-images.githubusercontent.com/31557847/200135604-22232693-8220-4633-8d39-57c9aeb35421.png)
 
@@ -22,6 +23,34 @@
       After
   
      ![Screenshot (13)](https://user-images.githubusercontent.com/31557847/200136172-ff0655b8-743c-493e-b5a7-1be324bef899.png)
+
+5. Combining 3 different datasets into single dataset (e Reaction table as your base table, then first join the relevant columns from your Content data 
+  set, and then the Reaction Types data set.)
+   Using Vlookup to get Sentiment , Score from ReactionTypes Table using common field Type
+   
+   ![Screenshot (14)](https://user-images.githubusercontent.com/31557847/200136710-8cbcf0ad-5565-40b7-b436-6481d4b6d16c.png)
+   ![Screenshot (15)](https://user-images.githubusercontent.com/31557847/200136762-ab6f561b-7e83-4f02-ad24-214b4babc763.png)
+  
+   Using Vlookup to get Category from Category Dataset using ContentId as common field and finding the exact match
+   
+   ![Screenshot (16)](https://user-images.githubusercontent.com/31557847/200136791-18b323cf-3247-43a3-99c3-2e25a684c54e.png)
+
+6. Final Combined dataset 
+   
+   ![image](https://user-images.githubusercontent.com/31557847/200136839-74c2eb70-dfa1-4ebe-8e92-c68177655031.png)
+
+7. 
+
+
+   
+
+
+   
+
+   
+
+   
+   
 
 
 
