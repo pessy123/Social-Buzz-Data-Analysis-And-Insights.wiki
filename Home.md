@@ -39,7 +39,22 @@
    
    ![image](https://user-images.githubusercontent.com/31557847/200136839-74c2eb70-dfa1-4ebe-8e92-c68177655031.png)
 
-7. 
+7. We can either create a pivot table with categories and sum of scores to get top 5 categories that are trending
+   
+  ![image](https://user-images.githubusercontent.com/31557847/200137556-0be9b4ca-d260-409f-bfe3-213e0b810c07.png)
+  OR
+
+8. We can first find distinct categories removing duplicate categories and using SUMIF formulae to get sum of scores for all categories,
+  sort them by descending sum of scores to get top 5 trending categories
+  
+  ![image](https://user-images.githubusercontent.com/31557847/200137879-80baf180-9cd2-4202-9e60-4da383098d54.png)
+  
+  ![image](https://user-images.githubusercontent.com/31557847/200137969-cfb015f2-89af-4e0f-a134-a01e4f81d5e4.png)
+
+
+  
+
+
 
 
    
